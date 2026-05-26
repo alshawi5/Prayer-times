@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f1e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Prayer Times">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <title>Prayer Times | Bahrain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="location">
+        <span class="mosque-icon">🕌</span>
+        <div>
+          <div class="city">Manama, Bahrain</div>
+          <div class="gregorian" id="gregorian-date">—</div>
+          <div class="hijri" id="hijri-date">—</div>
+        </div>
+      </div>
+      <div class="clock" id="clock">--:--:--</div>
+    </header>
+
+    <div class="next-card" id="next-card">
+      <div class="next-label">Next Prayer</div>
+      <div class="next-name" id="next-name">—</div>
+      <div class="next-at" id="next-at">—</div>
+      <div class="countdown" id="countdown">—</div>
+    </div>
+
+    <div class="prayer-list" id="prayer-list">
+      <div class="loading">Loading prayer times…</div>
+    </div>
+
+    <div class="offline-banner" id="offline-banner">
+      Offline — showing cached times
+    </div>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

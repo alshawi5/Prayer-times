@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#0a0f1e"/>
+  <!-- Crescent moon -->
+  <circle cx="224" cy="230" r="115" fill="#c9a84c"/>
+  <circle cx="268" cy="202" r="95" fill="#0a0f1e"/>
+  <!-- 5-pointed star -->
+  <polygon
+    points="340,175 350,205 382,205 357,223 367,253 340,235 313,253 323,223 298,205 330,205"
+    fill="#c9a84c"/>
+</svg>
